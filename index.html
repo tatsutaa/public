@@ -1,202 +1,159 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <!-- 💡 スマホの画面幅に自動で合わせるための必須タグです。一字一句間違えないようにしてください -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nanzan Festival S1C Exhibition</title>
-    <link rel="stylesheet" href="nanzanfestival.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nanzan Festival S1C Exhibition</title>
+  <link rel="stylesheet" href="nanzanfestival.css">
 </head>
 <body>
-    <header class="hero-section">
-        <div class="hero-content">
-            <h1>
-                <strong>Nanzan Festival S1C Exhibition</strong>
-            </h1>
-        </div>
-    </header>
+  <header class="hero-section">
+    <div class="hero-content">
+      <h1><strong>Nanzan Festival S1C Exhibition</strong></h1>
+    </div>
+  </header>
 
+  <!-- 目次ナビゲーション -->
+  <nav class="page-nav">
+    <a href="#sec1">1.テーマ</a>
+    <a href="#sec2">2.アトラクション</a>
+    <a href="#sec3">3.こだわり</a>
+    <a href="#sec4">4.制作者</a>
+    <a href="#sec5">5.QR・画像</a>
+  </nav>
 
-    <section class="other-section js-fade">
-        <h2 class="section-title">1.テーマ説明</h2>
-        <p>
-            「南星のカーヴィー」とすることで、著作権の問題を回避しました。ほかにも「テテテ大王」にしています。<br>
-            ただし、キャラクターのデザインや世界観は「星のカービィ」を参考にしています。<br>
-            ゲームに出てくるカーヴィーがいつも誰かを救っている側なので、本展示ではカーヴィーには救われる側になってもらっています。<br>
-            本展示はトロッコに乗り、レーザー銃で敵を倒しながら、カーヴィーを助けるアトラクションです。<br>
-        </p>
-    </section>
+  <section id="sec1" class="other-section js-fade">
+    <h2 class="section-title">1.テーマ説明</h2>
+    <p>
+      「南星のカーヴィー」とすることで、著作権の問題を回避しました。ほかにも「テテテ大王」にしています。<br>
+      ただし、キャラクターのデザインや世界観は「星のカービィ」を参考にしています。<br>
+      ゲームに出てくるカーヴィーがいつも誰かを救っている側なので、本展示ではカーヴィーには救われる側になってもらっています。<br>
+      本展示はトロッコに乗り、レーザー銃で敵を倒しながら、カーヴィーを助けるアトラクションです。<br>
+    </p>
+  </section>
 
-    <section class="other-section js-fade">
-        <h2 class="section-title">2.アトラクション説明</h2>
-        <p>
-            トロッコに乗り、レーザー銃で敵を倒しながら、カーヴィーを助けるアトラクションです。<br>
-            トロッコは教室の中を走行し、レーザー銃で的に当てると的が光り、点数が加算されます。<br>
-            点数はトロッコに設置してあるタブレットに表示されます。<br>
-            注意してほしいのはレーザーの光です。誰かの目に入ると危険なので人に向けることは控えてください。<br>
-        </p>
-    </section>
+  <section id="sec2" class="other-section js-fade">
+    <h2 class="section-title">2.アトラクション説明</h2>
+    <p>
+      トロッコに乗り、レーザー銃で敵を倒しながら、カーヴィーを助けるアトラクションです。<br>
+      トロッコは教室の中を走行し、レーザー銃で的に当てると的が光り、点数が加算されます。<br>
+      点数はトロッコに設置してあるタブレットに表示されます。<br>
+      注意してほしいのはレーザーの光です。誰かの目に入ると危険なので人に向けることは控えてください。<br>
+    </p>
+  </section>
 
-    <section class="other-section js-fade">
-        <h2 class="section-title">3.こだわり</h2>
-        <p>
-            レーザー銃は木製で、トロッコの上に設置されており、レーザーの光が目に入らないように回転台の可動域を制限しています。ただし、それでも目に入ることがあるので、気を付けてください。<br>
-            レーザーの光が的に当たるとセンサーが反応し、excelで作ったプログラムによって、点数がカウントされ、トロッコに設置してあるタブレットに表示されます。<br>
-            excelのマクロで自動化しているところもあります。<br>
-            センサーは母機であるArTecのStuduinoにつながており、母機から子機までの距離分の導線は、はんだ付けによって延長しています。<br>
-            電子黒板には、この展示についての説明を動画で流しています。<br>
-            教室の外装の中央にある大きな木は中に段ボールを詰めることで安定させています。<br>
-            トロッコは台車と木材を組み合わせ、上に椅子を設置しています。椅子は固定してあるので安全です。トロッコについている台は揺れない構造にしています。外側に出ている釘は安全のためできる限り切断してあり、木材はやすりで面取りと表面を#80→#120→#320の粗さの順で研磨し、塗装してあります。<br>
-        </p>
-    </section>
+  <section id="sec3" class="other-section js-fade">
+    <h2 class="section-title">3.こだわり</h2>
+    <p>
+      レーザー銃は木製で、トロッコの上に設置されており、レーザーの光が目に入らないように回転台の可動域を制限しています。ただし、それでも目に入ることがあるので、気を付けてください。<br>
+      レーザーの光が的に当たるとセンサーが反応し、excelで作ったプログラムによって、点数がカウントされ、トロッコに設置してあるタブレットに表示されます。<br>
+      excelのマクロで自動化しているところもあります。<br>
+      センサーは母機であるArTecのStuduinoにつながっており、母機から子機までの距離分の導線は、はんだ付けによって延長しています。<br>
+      電子黒板には、この展示についての説明を動画で流しています。<br>
+      教室の外装の中央にある大きな木は中に段ボールを詰めることで安定させています。<br>
+      トロッコは台車と木材を組み合わせ、上に椅子を設置しています。椅子は固定してあるので安全です。トロッコについている台は揺れない構造にしています。外側に出ている釘は安全のためできる限り切断してあり、木材はやすりで面取りと表面を#80→#120→#320の粗さの順で研磨し、塗装してあります。<br>
+    </p>
+  </section>
 
-    <section class="other-section js-fade">
-        <h2 class="section-title">4.このサイトの制作者の紹介</h2>
-        <p>
-            制作者: Tacchan<br>
-            僕はこの展示において、主に木材加工、はんだ付け、サイトの制作を担当し、それ以外にもたくさんのことに携わりました。<br>
-            夏休みの間はほとんど木材加工をしていました。木材加工は、木材を切る、やすりで研磨するといったことです。<br>
-            はんだ付けは、文化祭前の週で行い、導線同士の接続をしていました。導線を切断し、被覆をはがして、もう一方の導線をねじることで一時的に固定し、はんだをはんだこてで溶かして固定し、接続部を絶縁テープ（養生テープ）で覆いました。導線の距離は数学の点と直線の距離を用いて算出しました。<br>
-            サイトの制作は、前々日から前日にかけて行いました。githubにVisual Studio Codeで作ったHTML、CSS、JavaScriptをCommitし、pushしてウェブ上に公開しています。そのサイトのURLをQRコードにして読み取ることで外部からサイトを見ることができるというわけです。<br>
-            文化祭の展示製作の全体的な感想として、我々の技術が磨かれた良い機会だったと存じております。これらの取り組みが我々の将来に役立つことを願うとともに、先生方、ご来校くださった皆様、その他この文化祭にご協力くださった方々に深く感謝を申し上げます。今後とも大変恐縮ながらよろしくお願い致します<br>
-        </p>
-    </section>
-    <section class="other-section js-fade">
-        <h2 class="section-title">5.QRコードと関連画像</h2>
-        <div>
-        <p>
-            このサイトのQRコード(拡散お願いします)
-        </p>
-        <a href="index.html" target="_blank" rel="noopener noreferrer">
-            <img src="github.png" alt="QRコード" title="QRコード" width="200" height="200">
-        </a>
-        </div>
-        
-        <div>
-        <p>
-            制作者のinstagram(是非フォローお願いします。QRコードをタップで入れます。)
-        </p>
-        <a href="https://www.instagram.com/tatsu733931882525?stkn=dWo2NnZqM2xhdTVk" target="_blank" rel="noopener noreferrer">
-        <img src="instagram.jpg" alt="制作者instagram" title="制作者instagram" width="300" height="400">   
-        </a>
-        </div>
-        
-        <div>
-        <p>
-            このサイトのHTML、CSS、JavaScript(githubにて公開しています)
-        </p>
-        <a href="https://github.com/tatsutaa" target="_blank" rel="noopener noreferrer">
+  <section id="sec4" class="other-section js-fade">
+    <h2 class="section-title">4.このサイトの制作者の紹介</h2>
+    <p>
+      制作者: Tacchan<br>
+      僕はこの展示において、主に木材加工、はんだ付け、サイトの制作を担当し、それ以外にもたくさんのことに携わりました。<br>
+      夏休みの間はほとんど木材加工をしていました。木材加工は、木材を切る、やすりで研磨するといったことです。<br>
+      はんだ付けは、文化祭前の週で行い、導線同士の接続をしていました。導線を切断し、被覆をはがして、もう一方の導線をねじることで一時的に固定し、はんだをはんだこてで溶かして固定し、接続部を絶縁テープ（養生テープ）で覆いました。導線の距離は数学の点と直線の距離を用いて算出しました。<br>
+      サイトの制作は、前々日から前日にかけて行いました。githubにVisual Studio Codeで作ったHTML、CSS、JavaScriptをCommitし、pushしてウェブ上に公開しています。そのサイトのURLをQRコードにして読み取ることで外部からサイトを見ることができるというわけです。<br>
+      文化祭の展示製作の全体的な感想として、我々の技術が磨かれた良い機会だったと存じております。これらの取り組みが我々の将来に役立つことを願うとともに、先生方、ご来校くださった皆様、その他この文化祭にご協力くださった方々に深く感謝を申し上げます。今後とも大変恐縮ながらよろしくお願い致します<br>
+    </p>
+  </section>
+
+  <section id="sec5" class="other-section js-fade">
+    <h2 class="section-title">5.QRコードと関連画像</h2>
+    
+    <div>
+      <p>このサイトのQRコード(拡散お願いします)</p>
+      <a href="index.html" target="_blank" rel="noopener noreferrer">
+        <img src="github.png" alt="QRコード" title="QRコード" width="200" height="200">
+      </a>
+    </div>
+    <div>
+      <p>制作者のinstagram(是非フォローお願いします。QRコードをタップで入れます。)</p>
+      <a href="https://www.instagram.com/tatsu733931882525?stkn=dWo2NnZqM2xhdTVk" target="_blank" rel="noopener noreferrer">
+        <img src="instagram.jpg" alt="制作者instagram" title="制作者instagram" width="300" height="400">
+      </a>
+    </div>
+    <div>
+      <p>このサイトのHTML、CSS、JavaScript(githubにて公開しています)</p>
+      <a href="https://github.com/tatsutaa" target="_blank" rel="noopener noreferrer">
         <img src="nanzanfestival.png" alt="このサイトのHTML、CSS、JavaScript" title="このサイトのHTML、CSS、JavaScript" width="200" height="200">
-        </a>
-        </div>
+      </a>
+    </div>
 
-        <div>
-        <p>
-            僕がした技術的なはんだ付け作業に関しての主な手順を画像とともに<br>
-            ↓センサーと接続する部分がついている導線を
-        </p>
-        <img src="dousenkatamari.jpg" alt="センサーと接続する部分がついている導線" title="センサーと接続する部分がついている導線" width="221.6" height="295.4">
-        </div>
+    <h3>はんだ付け作業の手順（横にスワイプできます 👉）</h3>
+    <div class="horizontal-scroll">
+      <div class="scroll-item">
+        <p>① センサー接続部がついた導線</p>
+        <img src="dousenkatamari.jpg" alt="センサーと接続する部分がついている導線">
+      </div>
+      <div class="scroll-item">
+        <p>② 裂く</p>
+        <img src="dousenippon.jpg" alt="一本の導線">
+      </div>
+      <div class="scroll-item">
+        <p>③ ストリッパーを用意</p>
+        <img src="stripper.jpg" alt="ストリッパー">
+      </div>
+      <div class="scroll-item">
+        <p>④ 半分くらいに切る</p>
+        <img src="setudandousen.jpg" alt="切断された一本の導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑤ 被覆を剥がす</p>
+        <img src="himakunasidousen.jpg" alt="被覆が剥がれた一本の導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑥ 赤い導線を用意</p>
+        <img src="akadousen.jpg" alt="赤い導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑦ 同じように切断</p>
+        <img src="groupdousen.jpg" alt="切断されてまとめられた赤い導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑧ 被覆を剥がす</p>
+        <img src="hihukunasiippondousen.jpg" alt="被覆を剥がされた赤い導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑨ 2本の導線を並べる</p>
+        <img src="narabete.jpg" alt="センサーの接続部がついた導線と赤い導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑩ ねじる</p>
+        <img src="nejiru.jpg" alt="ねじられた導線">
+      </div>
+      <div class="scroll-item">
+        <p>⑪ はんだを用意</p>
+        <img src="handa.jpg" alt="はんだ">
+      </div>
+      <div class="scroll-item">
+        <p>⑫ はんだこてで溶かす（手袋着用）</p>
+        <img src="handakote.jpg" alt="はんだこて">
+      </div>
+      <div class="scroll-item">
+        <p>⑬ くっつける</p>
+        <img src="kuttukeru.jpg" alt="くっつける">
+      </div>
+      <div class="scroll-item">
+        <p>⑭ テープで絶縁する</p>
+        <img src="tepu.jpg" alt="テープで絶縁">
+      </div>
+      <div class="scroll-item">
+        <p>⑮ 完成！</p>
+        <img src="kansei.jpg" alt="完成">
+      </div>
+    </div>
+  </section>
 
-        <div>
-        <p>
-            ↓裂いて
-        </p>
-        <img src="dousenippon.jpg" alt="一本の導線" title="一本の導線" width="221.6" height="295.4">    
-        </div>
-
-        <div>
-        <p>
-            ↓これで
-        </p>
-        <img src="stripper.jpg" alt="ストリッパー" title="ストリッパー" width="295.4" height=221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓半分くらいに切って
-        </p>
-        <img src="setudandousen.jpg" alt="切断された一本の導線" title="切断された一本の導線" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓被覆を剥がす
-        </p>
-        <img src="himakunasidousen.jpg" alt="被覆が剥がれた一本の導線" title="被覆が剥がれた一本の導線" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓次はこれを
-        </p>
-        <img src="akadousen.jpg" alt="赤い導線" title="赤い導線" width="221.6" height="295.4">
-        </div>
-
-        <div>
-        <p>
-            ↓同じように切断して
-        </p>
-        <img src="groupdousen.jpg" alt="切断されてまとめられた赤い導線" title="切断されてまとめられた赤い導線" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓同じように被覆を剥がして
-        </p>
-        <img src="hihukunasiippondousen.jpg" alt="被覆を剥がされた赤い導線" titile="被覆を剥がされた赤い導線" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓センサーの接続部がついた導線と赤い導線を持って
-        </p>
-        <img src="narabete.jpg" alt="センサーの接続部がついた導線と赤い導線" title="センサーの接続部がついた導線と赤い導線" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓ねじる
-        </p>
-        <img src="nejiru.jpg" alt="ねじられた導線" title="ねじられた導線" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓これを
-        </p>
-        <img src="handa.jpg" alt="はんだ" title="はんだ" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓これで溶かして(安全のため僕は手袋をしています)
-        </p>
-        <img src="handakote.jpg" alt="はんだこて" title="はんだこて" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓くっつける
-        </p>
-        <img src="kuttukeru.jpg" alt="くっつける" title="くっつける" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓テープで絶縁する
-        </p>
-        <img src="tepu.jpg" alt="テープで絶縁" title="テープで絶縁" width="295.4" height="221.6">
-        </div>
-
-        <div>
-        <p>
-            ↓完成
-        </p>
-        <img src="kansei.jpg" alt="完成" title="完成" width="295.4" height="221.6">
-        </div>
-        
-    </section>
-    <script src="nanzanfestival.js"></script>
+  <script src="nanzanfestival.js"></script>
 </body>
 </html>

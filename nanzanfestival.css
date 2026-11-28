@@ -256,3 +256,59 @@ img {
     text-align: center;
     overflow: hidden; /* 万が一中身がはみ出しても外に突き抜けさせない */
 }
+
+/* ==========================================
+   スクロール対策（目次・横スクロール・トップへ戻る）
+   ========================================== */
+html {
+    scroll-behavior: smooth; /* ボタンをタップした時にスルスルッと移動する */
+}
+
+/* 目次ナビゲーション */
+.page-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 20px 10px;
+    background-color: #f4f4f4;
+}
+
+.page-nav a {
+    text-decoration: none;
+    color: #333;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* はんだ付け手順の横スクロール枠 */
+.horizontal-scroll {
+    display: flex !important;
+    overflow-x: auto !important; /* 横スクロールを許可 */
+    scroll-snap-type: x mandatory; /* 1枚ずつピタッと止まる */
+    gap: 15px;
+    padding: 15px 5px;
+    -webkit-overflow-scrolling: touch; /* スマホで滑らかにスクロール */
+}
+
+/* 横スクロール内の各カード */
+.scroll-item {
+    flex: 0 0 80%; /* 次の画像が少しチラ見えして「横に動かせる」と直感的に分かる幅 */
+    max-width: 320px !important;
+    scroll-snap-align: center;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    margin-bottom: 0 !important;
+}
+
+.scroll-item p {
+    font-weight: bold;
+    font-size: 0.95rem;
+    margin-top: 0;
+}
