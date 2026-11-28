@@ -1,23 +1,31 @@
-# Cultural Festival Interactive Laser Attraction (Ver. 1 — Hardware & Field Log)
+# Cultural Festival Interactive Laser Attraction (Ver. 1 — Hardware & Optical Engineering Log)
 
-Documentation and hardware engineering log for the interactive laser-shooting minecart attraction built for our high school cultural festival. 
+Documentation, optical engineering analysis, and hardware fabrication log for the interactive laser-shooting minecart attraction built for our high school cultural festival.
 
 🔗 **Live Showcase Page:** [https://github.io](https://github.io)  
 🚀 **Next-Generation Evolution (Ver. 2 — Pico WH + Next.js + Firebase):** [nanzanculturalfestival](https://github.com)
 
 ---
 
-## Project Overview
-This repository serves as the initial prototype record (**Ver. 1**) and public showcase website (`index.html`, `nanzanfestival.css`, `nanzanfestival.js`) for our physical attraction. Visitors rode a hand-built cart and shot targets using a laser system.
+## 1. Problem Definition & Optical Hypothesis Testing (Physics Perspective)
+* **Initial Objective:** Expand the laser beam diameter using a convex lens to widen the effective target detection area.
+* **Physical Constraint Encountered:** Because the distance between the moving cart and the target changed dynamically during operation, a single fixed lens failed to maintain focus, resulting in unstable sensor detection.
+* **Trade-off Analysis of Alternatives:**
+  * **Infrared (IR) System:** Rejected due to (1) wide beam divergence making precise targeting difficult, and (2) dedicated IR receiver module costs exceeding budget constraints.
+  * **Commercial Parabolic Mirrors:** Rejected because precision optical curved mirrors were prohibitively expensive.
 
-### Key Engineering & Mathematical Highlights
-* **Mathematical Wire Routing:** Calculated optimal wire lengths across the physical attraction frame using the **point-to-line distance formula** to minimize material waste and tension.
-* **Optical Safety Design:** Physically restricted the rotational range of the laser turret to prevent accidental eye exposure for visitors and staff.
-* **Low-Cost Prototyping:** Built the initial control logic using **Studuino** and **Excel VBA macros** under strict budget constraints.
+## 2. Mathematical Modeling & Design (Mathematics Perspective)
+* **Paradigm Shift:** Transitioned from optical *refraction/transmission* (lenses) to controlled *diffuse reflection* using household aluminum foil to ensure a wide, reliable detection zone.
+* **Mathematical Approach:** To optimize the geometry of the reflective surface, I mathematically calculated the **focal length of a quadratic curve (parabola)** and translated the resulting equation into a structural CAD blueprint.
+
+## 3. Prototyping & Fabrication (Engineering Perspective)
+* **3D-Printed Custom Reflector:** Modeled the calculated quadratic curve in 3D CAD, fabricated the base structure using a **3D printer**, and lined the inner surface with aluminum foil—achieving the desired optical characteristics at minimal cost.
+* **Mathematical Wire Routing:** Calculated optimal sensor wire lengths across the attraction frame using the **point-to-line distance formula** to minimize material waste and mechanical tension.
+* **Optical Safety & Low-Cost Control:** Physically restricted the rotational range of the laser turret to prevent eye exposure, and implemented initial control logic using **Studuino** and **Excel VBA macros**.
 
 ---
 
-## Hardware Fabrication & Wiring Process
+## 4. Hardware Fabrication & Wiring Process
 Custom sensor extension harnesses were fabricated by hand to connect targets across the attraction frame:
 
 | Step | Process | Reference Image |
@@ -29,9 +37,9 @@ Custom sensor extension harnesses were fabricated by hand to connect targets acr
 
 ---
 
-## Lessons Learned & Evolution to Ver. 2
-Operating this system live at the cultural festival revealed three critical engineering bottlenecks, which directly drove the architecture of **Ver. 2 (`nanzanculturalfestival`)**:
+## 5. Field Lessons & Evolution to Ver. 2
+Operating this attraction live at the cultural festival uncovered key engineering bottlenecks that drove the development of **Ver. 2 (`nanzanculturalfestival`)**:
 
 1. **Insulation Reliability:** Standard electrical tape (`tepu.jpg`) peeled off under mechanical stress during live operation, requiring frequent emergency soldering repairs. Upgraded to **heat-shrink tubing** in Ver. 2.
-2. **Optical Focusing:** Single-lens focusing failed as target distances varied dynamically. Replaced with a **3D-printed quadratic curve (parabolic) reflector** lined with aluminum foil.
-3. **System Latency & Scalability:** Migrated from Studuino + Excel macros to an **OS-less Raspberry Pi Pico WH (edge processing)** integrated with **Next.js and Firebase Realtime Database** for real-time scoring and digital queue ticketing
+2. **System Latency & Scalability:** Migrated from Studuino + Excel macros to an **OS-less Raspberry Pi Pico WH (edge processing)** integrated with **Next.js and Firebase Realtime Database** for low-latency scoring and digital queue ticketing.
+
