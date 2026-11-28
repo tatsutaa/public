@@ -17,6 +17,8 @@ Documentation, optical engineering analysis, and hardware fabrication log for th
 ## 2. Mathematical Modeling & Design (Mathematics Perspective)
 * **Paradigm Shift:** Transitioned from optical *refraction/transmission* (lenses) to controlled *diffuse reflection* using household aluminum foil to ensure a wide, reliable detection zone.
 * **Mathematical Approach:** To optimize the geometry of the reflective surface, I mathematically calculated the **focal length of a quadratic curve (parabola)** and translated the resulting equation into a structural CAD blueprint.
+* ![3D Paraboloid & Laser Focusing Simulation](paraboloid_focusing.png)
+*Figure: 3D ray-tracing simulation of the parabolic reflector ($z = \frac{x^2 + y^2}{4f}$ with focal length $f = 1.0$) modeled in Python (Matplotlib), verifying that parallel incoming laser rays converge precisely onto the sensor at $(0, 0, 1.0)$.*
 
 ## 3. Prototyping & Fabrication (Engineering Perspective)
 * **3D-Printed Custom Reflector:** Modeled the calculated quadratic curve in 3D CAD, fabricated the base structure using a **3D printer**, and lined the inner surface with aluminum foil—achieving the desired optical characteristics at minimal cost.
